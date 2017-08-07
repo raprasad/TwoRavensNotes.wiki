@@ -1,4 +1,6 @@
 - [Data/metadata files](/raprasad/TwoRavensNotes/wiki/Data-metadata-files)
+- Package notes
+   - [D3](https://github.com/raprasad/TwoRavensNotes/wiki/D3-note)
 - [Metadata Overview](https://github.com/raprasad/TwoRavensNotes/wiki/Metadata-Overview)
 - [Rook Scripts](https://github.com/raprasad/TwoRavensNotes/wiki/Rook-Scripts)
     - [preprocess.R](https://github.com/raprasad/TwoRavensNotes/wiki/preprocess.R)
