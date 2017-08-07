@@ -16,7 +16,7 @@
 
 ### rooksource.R
 
-spools up system
+- spools up system
 
 ### rooksubset.R
 
