@@ -2,8 +2,9 @@
 # TwoRavens data/metadata files
 
   1. Preprocess file
-  1. Data file
+  1. Data file (original/transformed)
   1. Overlays (optional/near-future)
+  1. Data files - transformed/saved (future)
 
 ## 1. Preprocess file
 
