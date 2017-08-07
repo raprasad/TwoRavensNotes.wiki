@@ -11,6 +11,8 @@ Thoughts:
   - Quick thoughts:
     - Capture service calls to various R services, TA2 services, and possibly python services?
     - e.g. With thought of re-running service calls later?
-    - If it's a dataset user, allow person to send steps to Dataverse for later recall/replay?
+    - Short term/long-term storage of transformed data?
+      - Do we 
+      - If it's a dataverse user, allow person to send steps to Dataverse for later recall/replay?
 
 
