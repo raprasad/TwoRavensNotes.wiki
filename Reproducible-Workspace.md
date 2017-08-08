@@ -12,11 +12,11 @@ Allow the workspace spheres and relationships to be reproduced/reconstituted dur
 ---|---|---|---
 |1|Selected spheres|selected variables|note how 1st three spheres are chosen|
 |2|sphere position|is this done elsewhere?|which x/y coordinates should be saved?|
-|3|Edges, dependent variables|edges|is this done elsewhere?|
+|3|Edges, dependent variables|edges|now how edges captured for zelig requests|
 |4|Subset histograms|currently in transformed file|Should this be output to a new preprocess file?  What is the best way to persist this in a session?|
 
 
-#### ** Likely pages within the application include:
+#### **Likely pages within the application include:
   - login page
   - account creation page
   - account profile page (view/edit)
