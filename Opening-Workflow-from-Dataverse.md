@@ -24,6 +24,7 @@ These steps represent the TwoRavens browser (JS) calls after a user clicks "Expl
   - rook file: `rookdata.R`
       - variable name: `metadataurl`
       - `metadataurl=everything$zmetadataurl`
+      - added to config list as `metadata`: `config=list(metadata=metadataurl,user=username,data=datanm)`
   - data saved?  stored in memory for session?
   - [Example DDI](https://github.com/raprasad/TwoRavensNotes/wiki/Example-DDI)
 
