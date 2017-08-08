@@ -64,3 +64,18 @@
   - example url: https://rserve.dataverse.harvard.edu/dataexplore/data/zelig5choicemodels.json
   - [JSON Example](https://github.com/raprasad/TwoRavensNotes/wiki/Example-Zelig-Choice-Models-List)
  
+### 5. Send Request from gui.html to Rook App
+
+  - example url: https://rserve.dataverse.harvard.edu/custom/dataapp
+  - form data:
+      ```json
+        {"zdata":"WinnerTakesItAllData1.tab","zedges":[["neighb","idresp"],["idresp","w1_byear"]],"ztime":[],"znom":[],"zcross":[],"zmodel":"","zvars":["idresp","neighb","w1_byear"],"zdv":[],"zdataurl":"https://dataverse.harvard.edu/api/access/datafile/3042447?key=","zsubset":[["",""],[],["",""]],"zsetx":[["",""],["",""],["",""]],"zmodelcount":0,"zplot":[],"zsessionid":"","zdatacite":"Marien, Sofie, Kern, Anna, 2017, \"Replication Data for \"The Winner Takes it All: Revisiting the Effect of Direct Democracy on Citizens’ Political Support\"\", doi:10.7910/DVN/WKQTNZ, Harvard Dataverse, V1, UNF:6:EWcVJDciGTUdTHj8SIV5ig=="}
+      ```
+  - [JSON example formatted](https://github.com/raprasad/TwoRavensNotes/wiki/Initial-info-sent-to-rook)
+
+  - **Response from Rook**
+    - setting of session id
+        ```json
+            {"sessionid":["76d3446f-7157-4d87-b1e0-2bf22ab10787"]}
+        ```
+
