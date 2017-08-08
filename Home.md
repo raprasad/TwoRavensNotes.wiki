@@ -6,4 +6,4 @@ Please refer to the menu at right >>>>>
 
 potential re-structuring:
 
-![diagram](imgs/architecture_01.png?raw=true "diagram")]
+![diagram](https://github.com/raprasad/TwoRavensNotes/blob/master/imgs/architecture_01.png?raw=true "diagram")]
