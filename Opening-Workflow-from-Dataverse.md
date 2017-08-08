@@ -1,4 +1,10 @@
 
+These steps represent the TwoRavens browser (JS) calls after a user clicks "Explore" from this Dataverse page:
+  - https://dataverse.harvard.edu/file.xhtml?fileId=3042447&datasetVersionId=127999
+
+---
+
+
 ### 1. Request Preprocess JSON results from Dataverse
 
  
