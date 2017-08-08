@@ -1,5 +1,6 @@
 8/8/2017
-Initial info from rook.  File: https://dataverse.harvard.edu/file.xhtml?fileId=3042447&datasetVersionId=127999
+Initial info sent to rook from `gui.html`.  
+  - File: https://dataverse.harvard.edu/file.xhtml?fileId=3042447&datasetVersionId=127999
 
 ```json
        {
