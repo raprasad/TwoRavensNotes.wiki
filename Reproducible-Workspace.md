@@ -17,13 +17,15 @@ Save workspace state within session info.
 |3|Edges, dependent variables|edges|now how edges captured for zelig requests|
 |4|Subset histograms|currently in transformed file|Should this be output to a new preprocess file?  What is the best way to persist this in a session?|
 
-- Actions that trigger saving session state
+#### Actions that trigger saving session state
   - Selecting a variable for the workspace
   - Selected a dependent variable
   - Saving edges
   - Subsetting (potentially)
   - Selecting a model (e.g. redo highlight)
   - Saving state of window panes/tabs
+
+---
 
 #### **Likely pages within the application include:
   - login page
