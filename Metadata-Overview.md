@@ -18,6 +18,9 @@ Types include:
 A variable does not need to be only one of these things, and **will often be more than one** (both "string" and "location"). 
   - We'll also allow users to specify a date format and a location resolution (state, city, country, other). 
 
+See google converter for background: e.g. https://www.google.com/search?q=google+converter+units&rlz=1C5CHFA_enUS756US756&oq=google+converter+units&aqs=chrome..69i57j0j69i60j0l3.4408j0j7&sourceid=chrome&ie=UTF-8
+  - Users may want to tag within a dataset
+
 ## Recoding
 
 users will often want to recode things.  Examples:
