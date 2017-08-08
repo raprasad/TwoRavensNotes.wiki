@@ -8,7 +8,8 @@ These steps represent the TwoRavens browser (JS) calls after a user clicks "Expl
 ### 1. Request Preprocess JSON results from Dataverse
 
   - example url: https://dataverse.harvard.edu/api/access/datafile/3042447?key=&format=prep
-    - app_ddi.js -> `pURL`
+  - app_ddi.js 
+      - variable name: `pURL`
   - data saved?  stored in memory for session?
   - Examples:
      - [Production Preprocess data](https://github.com/raprasad/TwoRavensNotes/wiki/example-of-preprocess-result-file)
@@ -17,6 +18,8 @@ These steps represent the TwoRavens browser (JS) calls after a user clicks "Expl
 ### 2. Request DDI from Dataverse
 
   - example url: https://dataverse.harvard.edu/api/meta/datafile/3042447
+  - app_ddi.js 
+      - variable name: `metadataurl`
   - data saved?  stored in memory for session?
   - [Example DDI](https://github.com/raprasad/TwoRavensNotes/wiki/Example-DDI)
 
