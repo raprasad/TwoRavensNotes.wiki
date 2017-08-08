@@ -18,8 +18,12 @@ These steps represent the TwoRavens browser (JS) calls after a user clicks "Expl
 ### 2. Request DDI from Dataverse
 
   - example url: https://dataverse.harvard.edu/api/meta/datafile/3042447
-  - app_ddi.js 
+  - UI file: `app_ddi.js` 
       - variable name: `metadataurl`
+      - wrapped into request as: `zparams.zmetadataurl=metadataurl;`
+  - rook file: `rookdata.R`
+      - variable name: `metadataurl`
+      - `metadataurl=everything$zmetadataurl`
   - data saved?  stored in memory for session?
   - [Example DDI](https://github.com/raprasad/TwoRavensNotes/wiki/Example-DDI)
 
