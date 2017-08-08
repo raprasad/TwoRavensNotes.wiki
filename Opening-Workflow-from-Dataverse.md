@@ -57,7 +57,10 @@
 
   - static list from a JSON file
   - example url: https://rserve.dataverse.harvard.edu/dataexplore/data/zelig5models.json
-  - [Example JSON Models](https://github.com/raprasad/TwoRavensNotes/wiki/Example-Zelig-Models-List)
+  - [JSON Example](https://github.com/raprasad/TwoRavensNotes/wiki/Example-Zelig-Models-List)
 
-
+### 4. Load Zelig choice models from Rook
+  - static list from JSON 
+  - example url: https://rserve.dataverse.harvard.edu/dataexplore/data/zelig5choicemodels.json
+  - [JSON Example](https://github.com/raprasad/TwoRavensNotes/wiki/Example-Zelig-Choice-Models-List)
  
