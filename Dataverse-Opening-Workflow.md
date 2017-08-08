@@ -46,3 +46,12 @@
           "defaultBinary":"no"
        }
       ```
+
+### 2. Request DDI
+
+  - example url: https://dataverse.harvard.edu/api/meta/datafile/3042447
+  - data saved?  stored in memory for session?
+  - [Example DDI](https://github.com/raprasad/TwoRavensNotes/wiki/Example-DDI)
+
+###
+ 
