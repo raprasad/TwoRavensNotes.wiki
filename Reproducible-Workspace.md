@@ -1,4 +1,4 @@
-The application will likely have multiple pages--not only the main workspace views.
+The application will have multiple pages--not only the main workspace view.
 
 ### Issue
 
