@@ -1,5 +1,5 @@
 
-### 1. Request Preprocess JSON results
+### 1. Request Preprocess JSON results from Dataverse
 
  
   - example url: https://dataverse.harvard.edu/api/access/datafile/3042447?key=&format=prep
@@ -47,11 +47,17 @@
        }
       ```
 
-### 2. Request DDI
+### 2. Request DDI from Dataverse
 
   - example url: https://dataverse.harvard.edu/api/meta/datafile/3042447
   - data saved?  stored in memory for session?
   - [Example DDI](https://github.com/raprasad/TwoRavensNotes/wiki/Example-DDI)
 
-###
+### 3. Load Zelig models from Rook
+
+  - static list from a JSON file
+  - example url: https://rserve.dataverse.harvard.edu/dataexplore/data/zelig5models.json
+  - [Example JSON Models](https://github.com/raprasad/TwoRavensNotes/wiki/Example-Zelig-Models-List)
+
+
  
