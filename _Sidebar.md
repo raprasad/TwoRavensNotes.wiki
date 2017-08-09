@@ -7,4 +7,6 @@
 - [Metadata Overview](https://github.com/raprasad/TwoRavensNotes/wiki/Metadata-Overview)
 - [Rook Scripts](https://github.com/raprasad/TwoRavensNotes/wiki/Rook-Scripts)
     - [preprocess.R](https://github.com/raprasad/TwoRavensNotes/wiki/preprocess.R)
-- [Subsetting](https://github.com/raprasad/TwoRavensNotes/wiki/Subsetting)
+- "Functions"
+  - [Subsetting](https://github.com/raprasad/TwoRavensNotes/wiki/Subsetting)
+  - [Unit conversion](https://github.com/raprasad/TwoRavensNotes/wiki/Unit-Conversion)
