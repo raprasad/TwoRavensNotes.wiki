@@ -9,6 +9,10 @@
 1. `zplot` - array of chart types for each variable in `zvars`
      - e.g. `"zplot":["continuous","bar","bar"]`
 
+
+---
+
+
 ```json
 {
    "zdataurl":"",
