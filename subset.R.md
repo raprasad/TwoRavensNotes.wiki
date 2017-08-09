@@ -13,11 +13,14 @@
 {
    "zdataurl":"",
    "zvars":[
+      "onset",
+      "wars",
       "Oil"
    ],
    "zsubset":[
       [
-
+         0,
+         null
       ],
       [
 
@@ -28,6 +31,8 @@
    ],
    "zsessionid":"3D7ED5C4-394A-42BE-8E0F-A76CB8D5D4A1",
    "zplot":[
+      "bar",
+      "bar",
       "bar"
    ],
    "callHistory":[
