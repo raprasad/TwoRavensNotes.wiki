@@ -1,8 +1,4 @@
-### Example of Rook Response:
 
-  - See https://github.com/raprasad/TwoRavensNotes/wiki/subset-response-JSON
-
----
 
 
 ```json
