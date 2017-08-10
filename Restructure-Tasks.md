@@ -22,7 +22,13 @@ Apps
       - Actual file + 2R Metadata
       - Just actual file
 
+## Integration
+
 ### Establish build/deploy procedure
 
 - [ ] Manual run through with adjustments to LA's scripts
 - [ ] Dockerization
+
+### Gitlab
+
+- [ ] Open stack
