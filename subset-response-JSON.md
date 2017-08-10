@@ -10,7 +10,9 @@ The result of a subset call is a link to a file containing preprocess metadata.
 ```
 
 
-Example of a subset response contained in link `https://rserve.dataverse.harvard.edu/custom/preprocess_dir/preprocessSubset_b704922a-71fa-44b0-bfa9-280ae5ef5fd9.txt` from above:
+Example of a subset response contained in link from above*: 
+
+(* `https://rserve.dataverse.harvard.edu/custom/preprocess_dir/preprocessSubset_b704922a-71fa-44b0-bfa9-280ae5ef5fd9.txt`):
 
 ```json
 {
