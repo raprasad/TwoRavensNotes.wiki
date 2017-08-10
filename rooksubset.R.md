@@ -13,6 +13,8 @@
 
 **Example of full request**: https://github.com/raprasad/TwoRavensNotes/wiki/Request-from-UI-to-Rook
 
+---
+
 ### Example of Rook Response:
 
   - See https://github.com/raprasad/TwoRavensNotes/wiki/subset-response-JSON
