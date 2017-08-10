@@ -11,7 +11,7 @@
 1. `zplot` - array of chart types for each variable in `zvars`
      - e.g. `"zplot":["continuous","bar","bar"]`
 
-- See example of full request: https://github.com/raprasad/TwoRavensNotes/wiki/Request-from-UI-to-Rook
+- Example of full request: https://github.com/raprasad/TwoRavensNotes/wiki/Request-from-UI-to-Rook
 
 ### Example of Rook Response:
 
