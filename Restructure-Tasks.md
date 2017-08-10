@@ -1,6 +1,6 @@
+Running notes on larger restructuring tasks.
 
 ### Route calls through Django
-
 
 Apps
 - [ ] zelig - simple route; serve images via R
