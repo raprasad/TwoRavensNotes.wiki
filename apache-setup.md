@@ -16,5 +16,6 @@
 ## old refs:
 
 - download rapache: http://rapache.net/downloads.html
+- OS X 10.11 (2016): http://weinerjm.github.io/rapache-mac-os-x/
 - build script (2011): https://github.com/tregoning/RApache-Installer/blob/master/install-rapache.sh
-- build (2010): http://worldofrcraft.blogspot.com/2010/08/installing-rapache-on-mac-os-x-snow.html
+- instructions (2010): http://worldofrcraft.blogspot.com/2010/08/installing-rapache-on-mac-os-x-snow.html
