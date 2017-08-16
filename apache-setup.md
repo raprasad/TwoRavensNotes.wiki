@@ -1,10 +1,14 @@
 ## 1st run mac
 
 - install R via brew:
+
+  - src: https://apple.stackexchange.com/questions/121401/how-do-i-install-r-on-os-x-using-homebrew
 ```
 brew tap caskroom/cask
 brew install r
 brew install r-gui
+brew linkapps r-gui  # creates symlinks in /Applications
+open /Applications/R.app  # or via Applications menu
 ```
 
 - mac apache install (via brew): https://getgrav.org/blog/macos-sierra-apache-multiple-php-versions
