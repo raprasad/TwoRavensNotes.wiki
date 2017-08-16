@@ -11,3 +11,7 @@
     ```
     sudo apachectl -k restart
     ```
+
+## old ref but useful:
+
+http://worldofrcraft.blogspot.com/2010/08/installing-rapache-on-mac-os-x-snow.html
