@@ -1,6 +1,7 @@
 ## 1st run mac
 
 - mac apache install (via brew): https://getgrav.org/blog/macos-sierra-apache-multiple-php-versions
+  - may just switch to ubuntu for sanity
 
 - edit conf file
     ```
@@ -12,6 +13,8 @@
     sudo apachectl -k restart
     ```
 
-## old ref but useful:
+## old refs:
 
-http://worldofrcraft.blogspot.com/2010/08/installing-rapache-on-mac-os-x-snow.html
+- download rapache: http://rapache.net/downloads.html
+- build script (2011): https://github.com/tregoning/RApache-Installer/blob/master/install-rapache.sh
+- build (2010): http://worldofrcraft.blogspot.com/2010/08/installing-rapache-on-mac-os-x-snow.html
