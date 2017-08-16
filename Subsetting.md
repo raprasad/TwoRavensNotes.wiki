@@ -4,7 +4,7 @@ Subsetting is accomplished by "brushing" the histograms of the variables.
 
 ### Actions:
   - Rewrites the current data file based on the new subset (row selection) 
-  - ?: Does it also create a new preprocess file?
+  - Returns a link to a preprocess file containing all variables
 
 ### Thoughts:
 
