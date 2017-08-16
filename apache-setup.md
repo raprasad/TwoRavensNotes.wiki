@@ -4,5 +4,5 @@
 
 - conf file
 ```
-atom /usr/local/etc/apache2/2.4/httpd.conf
+atom /usr/local/etc/apache2/2.4/ # open httpd.conf
 ```
