@@ -7,4 +7,7 @@
     atom /usr/local/etc/apache2/2.4/ # open httpd.conf
     ```
 
-- apache restart: `sudo apachectl -k restart`
+- apache restart:
+    ```
+    sudo apachectl -k restart
+    ```
