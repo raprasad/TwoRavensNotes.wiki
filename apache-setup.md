@@ -1,5 +1,12 @@
 ## 1st run mac
 
+- install R via brew:
+```
+brew tap caskroom/cask
+brew install r
+brew install r-gui
+```
+
 - mac apache install (via brew): https://getgrav.org/blog/macos-sierra-apache-multiple-php-versions
   - may just switch to ubuntu for sanity
 
