@@ -10,7 +10,7 @@
 
 ### Examples
 
-- CAPNow project at HLS:  
+- CAPNow project at HLS
   - https://github.com/harvard-lil/CAPNow/blob/develop/webpack.config.base.js
 - perma at HLS
   - https://github.com/harvard-lil/CAPNow/blob/develop/webpack.config.base.js
