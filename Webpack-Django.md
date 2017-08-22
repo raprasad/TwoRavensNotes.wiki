@@ -3,7 +3,10 @@
   
 - **Code**: https://github.com/ezhome/django-webpack-loader
 
-- **Write up**: http://owaislone.org/blog/webpack-plus-reactjs-and-django/
+### Write ups: 
+
+- http://owaislone.org/blog/webpack-plus-reactjs-and-django/
+- http://blog.toymakerlabs.com/getting-started-with-webpack-and-django/
 
 ### Examples
 
