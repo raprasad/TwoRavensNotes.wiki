@@ -1,7 +1,20 @@
+Pieces:
+
+- RApache
+  - no ubuntu docker images out there, need to start with ndslabs and modify
+- Node
+  - prod, can ship with built assets.  
+  - See note about `libssl-dev` on Ubuntu 17.04 in install.md
+- Webpack, configure to build to same name?
+
+
+---
+(OLD - switch to ubuntu for sanity)
+
 ## 1st run mac
 
 - mac apache install (via brew): https://getgrav.org/blog/macos-sierra-apache-multiple-php-versions
-  - may just switch to ubuntu for sanity
+  - switch to ubuntu for sanity
 
 - edit conf file
     ```
