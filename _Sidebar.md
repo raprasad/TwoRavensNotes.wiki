@@ -4,6 +4,7 @@
 - [Reproducible Workspace](https://github.com/raprasad/TwoRavensNotes/wiki/Reproducible-Workspace)
 - Deploy
   - [apache notes](https://github.com/raprasad/TwoRavensNotes/wiki/apache-setup)
+  - [webpack django](https://github.com/raprasad/TwoRavensNotes/wiki/Webpack-Django)
 - Package notes
    - [D3](https://github.com/raprasad/TwoRavensNotes/wiki/D3-note)
 - [Metadata Overview](https://github.com/raprasad/TwoRavensNotes/wiki/Metadata-Overview)
