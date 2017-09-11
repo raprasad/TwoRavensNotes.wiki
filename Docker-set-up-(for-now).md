@@ -9,6 +9,7 @@
 
 - **gRPC service** - Dockerfile in main repository with name `Dockerfile-grpc`
 
-- **Nginx front** - config file in main repository under ... tworavensproject/setup/nginx/tworavens.conf
+- **Nginx front** - Dockerfile in main repository with name `Dockerfile-nginx`
+Config file in main repository under `setup/nginx/tworavens.conf`
 
 
