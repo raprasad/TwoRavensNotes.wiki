@@ -1,5 +1,5 @@
 ### Some Terms
-  - A **Dockerfile** is a text file containing instructions on how to create **Image**
+  - A **Dockerfile** is a text file containing instructions on how to create an **Image**
   - Once created, an **Image** can be “run”, “shared”, etc
   - Running an **Image** instantiates a **Container**.  
     - Example: The rook application will run in a separate **Container** -- its own web service
