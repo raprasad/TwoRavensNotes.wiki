@@ -1,3 +1,9 @@
+References:
+  - official tutorial: https://docs.docker.com/get-started/#setup
+  - docker compose example with django: https://docs.docker.com/compose/django/#create-a-django-project
+     - We (unfortunately) are using Kubernetes instead of Docker compose but reading the above gives a feel for the idea
+
+
 ### Some Terms
   - A **Dockerfile** is a text file containing instructions on how to create an **Image**
   - Once created, an **Image** can be “run”, “shared”, etc
