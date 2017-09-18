@@ -3,8 +3,9 @@
 - [Data/metadata files](/raprasad/TwoRavensNotes/wiki/Data-metadata-files)
 - [Reproducible Workspace](https://github.com/raprasad/TwoRavensNotes/wiki/Reproducible-Workspace)
 - Deploy
-  - [apache notes](https://github.com/raprasad/TwoRavensNotes/wiki/apache-setup)
+  - [docker notes](https://github.com/raprasad/TwoRavensNotes/wiki/Docker-notes)
   - [webpack django](https://github.com/raprasad/TwoRavensNotes/wiki/Webpack-Django)
+  - ~~[apache notes](https://github.com/raprasad/TwoRavensNotes/wiki/apache-setup)~~
 - Package notes
    - [D3](https://github.com/raprasad/TwoRavensNotes/wiki/D3-note)
 - [Metadata Overview](https://github.com/raprasad/TwoRavensNotes/wiki/Metadata-Overview)
