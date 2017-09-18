@@ -1,0 +1,21 @@
+### Some Terms
+  - A **Dockerfile** is a text file containing instructions on how to create **Image**
+  - Once created, an **Image** can be “run”, “shared”, etc
+  - Running an **Image** instantiates a **Container**.  
+    - Example: The rook application will run in a separate **Container** -- its own web service
+
+### Some relationships
+- **Dockerfile** (text file) -> **Image** (binary blob) -> **Container** (running service/app/etc)
+- (_build_  **Dockerfile**) -> **Image**   
+- (_run_ **Image**) -> **Container**
+
+
+### Container -> _New_ Image
+  - You can ssh into a **Container**, make changes, and Save it as a _New_ **Image** .
+     - **Container** -> _New_ **Image** 
+  - Making a _New_ **Image** is great for dev, initial setup
+  - However, changes to get to the _New_ **Image** should be captured in a **Dockerfile** or later recreation (what exactly did I do to make that image?) is difficult
+
+### Sharing
+
+- Many images are shared to Dockerhub
