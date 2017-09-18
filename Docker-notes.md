@@ -2,7 +2,7 @@
   - official tutorial: https://docs.docker.com/get-started/#setup
   - docker compose example with django: https://docs.docker.com/compose/django/#create-a-django-project
      - We (unfortunately) are using Kubernetes instead of Docker compose but reading the above gives a feel for the idea
-
+  - docker compose file close to what we're doing: https://github.com/raprasad/TwoRavens-docker/blob/master/docker-compose.yml
 
 ### Some Terms
   - A **Dockerfile** is a text file containing instructions on how to create an **Image**
