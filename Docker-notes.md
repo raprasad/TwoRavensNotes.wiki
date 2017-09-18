@@ -6,6 +6,7 @@
 
 ### Some relationships
 - **Dockerfile** (text file) -> **Image** (binary blob) -> **Container** (running service/app/etc)
+  - **Dockerfile** -> **Image** -> **Container** 
 - (_build_  **Dockerfile**) -> **Image**   
 - (_run_ **Image**) -> **Container**
 
@@ -18,4 +19,13 @@
 
 ### Sharing
 
-- Many images are shared to Dockerhub
+- Many images are shared to Dockerhub.  This allows anyone to `pull` images down to their local machine
+   - Once Docker is installed, you could write `docker pull ubuntu` and it would download an `ubuntu` **Image**
+- Dockerhub can point to a **Dockerfile** in github and build an image automatically.
+- Example:
+   - Dockerfile for Rook service in TwoRavens: https://github.com/vjdorazio/TwoRavens/blob/master/rook/Dockerfile
+   - Rook service image available on Docker Hub: https://hub.docker.com/r/rprasad7/tworavens-r-service/
+   - Now any docker user can run `docker pull rprasad7/tworavens-r-service`
+
+- Note: The D3M project has its own version of Gitlab running which is a combination of Github and Docker hub.
+  - We'll need to copy the TwoRavens repository to their system and set up builds for each of our Dockerfiles
