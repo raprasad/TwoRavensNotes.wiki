@@ -16,6 +16,8 @@ This gives a high-level view of the 3 to 4 Dockerfiles needed for an initial run
 
 We are not using it for the integration next week but this may be helpful to see how a docker compose file sets up relationships between services.  Each service (nginx, rook-service, tworavens) has its own Dockerfile that the `build` statement points to.  (From https://github.com/raprasad/TwoRavens-docker)
 
+For our deployment kubernetes will take on the role of deploying containers in an openstack environment.
+
 ```yaml
 version: '3'
 
