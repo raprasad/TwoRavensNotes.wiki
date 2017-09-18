@@ -4,6 +4,8 @@
      - We (unfortunately) are using Kubernetes instead of Docker compose but reading the above gives a feel for the idea
   - docker compose file close to what we're doing: https://github.com/raprasad/TwoRavens-docker/blob/master/docker-compose.yml
 
+---
+
 ### Some Terms
   - A **Dockerfile** is a text file containing instructions on how to create an **Image**
   - Once created, an **Image** can be “run”, “shared”, etc
